@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galli Hunter - Free Online Games & Tricks</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+  body { background: #090d16; color: #f8fafc; line-height: 1.6; }
+  header { background: linear-gradient(90deg, #0f172a, #1e1b4b); padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #38bdf8; position: sticky; top: 0; z-index: 100; }
+  .logo { font-size: 20px; font-weight: bold; color: #38bdf8; letter-spacing: 1px; }
+  nav a { color: #cbd5e1; text-decoration: none; margin-left: 14px; font-size: 14px; font-weight: 600; }
+  .hero { text-align: center; padding: 35px 20px; background: radial-gradient(circle at top, #1e293b, #090d16); }
+  .hero h1 { font-size: 26px; color: #fff; margin-bottom: 10px; }
+  .hero span { color: #38bdf8; }
+  .hero p { color: #94a3b8; max-width: 600px; margin: 0 auto 20px; font-size: 15px; }
+  .btn { display: inline-block; background: #38bdf8; color: #090d16; padding: 10px 24px; border-radius: 25px; font-weight: bold; text-decoration: none; }
+  .section { max-width: 1000px; margin: 25px auto; padding: 0 15px; }
+  .section-title { font-size: 20px; border-left: 4px solid #38bdf8; padding-left: 10px; margin-bottom: 18px; color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: #131c31; border: 1px solid #1e293b; border-radius: 12px; padding: 18px; }
+  .card h3 { color: #38bdf8; margin-bottom: 8px; font-size: 18px; }
+  .card p { color: #cbd5e1; font-size: 14px; }
+  .tag { display: inline-block; background: #1e293b; color: #4ade80; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; margin-bottom: 8px; }
+  footer { text-align: center; padding: 20px; background: #060911; color: #64748b; font-size: 13px; margin-top: 35px; border-top: 1px solid #1e293b; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🎮 GALLI HUNTER</div>
+  <nav>
+    <a href="#play-game">Play</a>
+    <a href="#tricks">Tricks</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Khelo Aur Jeeto <span>Bina Download Kiye</span></h1>
+  <p>Yahan aapko milenge free open-world browser games aur pro gaming tricks bilkul muft.</p>
+  <a href="#play-game" class="btn">Abhi Game Khelein 🚀</a>
+</div>
+
+<div class="section" id="play-game">
+  <h2 class="section-title">🔥 Featured Game: Galli Gold Hunter</h2>
+  <div style="text-align:center; background:#0f172a; color:#fff; padding:15px; border-radius:12px; max-width:420px; margin:auto; border:1px solid #38bdf8;">
+    <div style="display:flex; justify-content:space-between; background:#1e293b; padding:8px 12px; border-radius:8px; margin-bottom:8px; font-size:14px;">
+      <span>🪙 Coins: <b id="coinCount" style="color:#facc15;">0</b> / 15</span>
+      <span>🗺️ Mini-Map Active</span>
+    </div>
+    <canvas id="worldCanvas" width="360" height="360" style="background:#2e7d32; border:2px solid #38bdf8; border-radius:8px; touch-action:none; width:100%; max-width:360px;"></canvas>
+    <div id="winBanner" style="display:none; background:#16a34a; color:#fff; padding:10px; border-radius:8px; margin-top:8px; font-weight:bold;">
+      🎉 Jeet Gaye! Saare 15 Coins Mil Gaye!
+      <br><button onclick="initCityGame()" style="margin-top:6px; padding:6px 14px; background:#fff; color:#16a34a; border:none; border-radius:5px; font-weight:bold;">Phir Se Khelein 🔄</button>
+    </div>
+    <div style="margin-top:10px; user-select:none;">
+      <div><button onmousedown="keys.up=true" onmouseup="keys.up=false" ontouchstart="keys.up=true" ontouchend="keys.up=false" style="width:55px; height:45px; font-size:20px; background:#38bdf8; border:none; border-radius:8px;">⬆️</button></div>
+      <div style="margin-top:5px;">
+        <button onmousedown="keys.left=true" onmouseup="keys.left=false" ontouchstart="keys.left=true" ontouchend="keys.left=false" style="width:55px; height:45px; font-size:20px; background:#38bdf8; border:none; border-radius:8px; margin-right:55px;">⬅️</button>
+        <button onmousedown="keys.right=true" onmouseup="keys.right=false" ontouchstart="keys.right=true" ontouchend="keys.right=false" style="width:55px; height:45px; font-size:20px; background:#38bdf8; border:none; border-radius:8px;">➡️</button>
+      </div>
+      <div style="margin-top:5px;"><button onmousedown="keys.down=true" onmouseup="keys.down=false" ontouchstart="keys.down=true" ontouchend="keys.down=false" style="width:55px; height:45px; font-size:20px; background:#38bdf8; border:none; border-radius:8px;">⬇️</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="tricks">
+  <h2 class="section-title">💡 Latest Gaming Tricks & Tips</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">Pro Tip</span>
+      <h3>Galli Hunter Fast Win Trick</h3>
+      <p>Screen ke upar right corner mein bane Mini-Map par peele dots dekhein aur pehle kinare wale gharon ke peeche ke coins collect karein.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Mobile Gaming</span>
+      <h3>Phone Lag Free Kaise Rakhein</h3>
+      <p>Koi bhi heavy game khelne se pehle background apps band karein aur battery saver mode off rakhein taaki FPS drop na ho.</p>
+    </div>
+  </div>
+</div>
+
+<footer>© 2026 Galli Hunter Portal - 100% Free Browser Games</footer>
+
+<script>
+const canvas = document.getElementById("worldCanvas");
+const ctx = canvas.getContext("2d");
+const WORLD_SIZE = 1200;
+let player, houses, trees, coins, collected, keys = {};
+
+function initCityGame() {
+  document.getElementById("winBanner").style.display = "none";
+  collected = 0;
+  document.getElementById("coinCount").innerText = collected;
+  player = { x: 600, y: 600, size: 22, speed: 4 };
+  houses = [
+    { x: 150, y: 150, w: 140, h: 100, color: "#e11d48", roof: "#9f1239", label: "Villa" },
+    { x: 450, y: 120, w: 160, h: 110, color: "#2563eb", roof: "#1e40af", label: "Shop" },
+    { x: 850, y: 180, w: 150, h: 120, color: "#d97706", roof: "#92400e", label: "Cafe" },
+    { x: 180, y: 500, w: 130, h: 130, color: "#7c3aed", roof: "#5b21b6", label: "Home" },
+    { x: 820, y: 520, w: 180, h: 110, color: "#059669", roof: "#065f46", label: "Club" },
+    { x: 200, y: 880, w: 160, h: 120, color: "#db2777", roof: "#9d174d", label: "Mansion" },
+    { x: 520, y: 900, w: 140, h: 100, color: "#ea580c", roof: "#9a3412", label: "Garage" },
+    { x: 880, y: 860, w: 150, h: 130, color: "#0284c7", roof: "#075985", label: "Tower" }
+  ];
+  trees = [];
+  for (let i = 0; i < 45; i++) trees.push({ x: Math.random()*(WORLD_SIZE-60)+30, y: Math.random()*(WORLD_SIZE-60)+30, r: 18 });
+  coins = [];
+  while (coins.length < 15) {
+    let cx = Math.random()*(WORLD_SIZE-100)+50, cy = Math.random()*(WORLD_SIZE-100)+50;
+    if (!checkHouseCollision(cx-10, cy-10, 20)) coins.push({ x: cx, y: cy, taken: false });
+  }
+}
+
+function checkHouseCollision(nx, ny, size) {
+  for (let h of houses) {
+    if (nx < h.x + h.w && nx + size > h.x && ny < h.y + h.h && ny + size > h.y) return true;
+  }
+  return false;
+}
+
+window.addEventListener("keydown", e => {
+  if (["ArrowUp","w"].includes(e.key)) keys.up = true;
+  if (["ArrowDown","s"].includes(e.key)) keys.down = true;
+  if (["ArrowLeft","a"].includes(e.key)) keys.left = true;
+  if (["ArrowRight","d"].includes(e.key)) keys.right = true;
+});
+window.addEventListener("keyup", e => {
+  if (["ArrowUp","w"].includes(e.key)) keys.up = false;
+  if (["ArrowDown","s"].includes(e.key)) keys.down = false;
+  if (["ArrowLeft","a"].includes(e.key)) keys.left = false;
+  if (["ArrowRight","d"].includes(e.key)) keys.right = false;
+});
+
+function update() {
+  let nextX = player.x, nextY = player.y;
+  if (keys.up) nextY -= player.speed;
+  if (keys.down) nextY += player.speed;
+  if (keys.left) nextX -= player.speed;
+  if (keys.right) nextX += player.speed;
+  nextX = Math.max(10, Math.min(WORLD_SIZE - player.size - 10, nextX));
+  nextY = Math.max(10, Math.min(WORLD_SIZE - player.size - 10, nextY));
+  if (!checkHouseCollision(nextX, player.y, player.size)) player.x = nextX;
+  if (!checkHouseCollision(player.x, nextY, player.size)) player.y = nextY;
+  for (let c of coins) {
+    if (!c.taken && Math.hypot(player.x + 11 - c.x, player.y + 11 - c.y) < 22) {
+      c.taken = true;
+      collected++;
+      document.getElementById("coinCount").innerText = collected;
+      if (collected === 15) document.getElementById("winBanner").style.display = "block";
+    }
+  }
+}
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  let camX = Math.max(0, Math.min(WORLD_SIZE - canvas.width, player.x - canvas.width / 2));
+  let camY = Math.max(0, Math.min(WORLD_SIZE - canvas.height, player.y - canvas.height / 2));
+  ctx.save();
+  ctx.translate(-camX, -camY);
+  ctx.fillStyle = "#388e3c"; ctx.fillRect(0, 0, WORLD_SIZE, WORLD_SIZE);
+  ctx.fillStyle = "#334155";
+  ctx.fillRect(0, 350, WORLD_SIZE, 70); ctx.fillRect(0, 720, WORLD_SIZE, 70);
+  ctx.fillRect(360, 0, 70, WORLD_SIZE); ctx.fillRect(720, 0, 70, WORLD_SIZE);
+  ctx.fillStyle = "#0ea5e9"; ctx.beginPath(); ctx.arc(580, 560, 65, 0, Math.PI*2); ctx.fill();
+  for (let h of houses) {
+    ctx.fillStyle = h.color; ctx.fillRect(h.x, h.y, h.w, h.h);
+    ctx.fillStyle = h.roof; ctx.fillRect(h.x+12, h.y+12, h.w-24, h.h-24);
+    ctx.fillStyle = "#fff"; ctx.font = "bold 13px sans-serif"; ctx.fillText(h.label, h.x+20, h.y+h.h/2+4);
+  }
+  for (let c of coins) {
+    if (!c.taken) { ctx.fillStyle = "#facc15"; ctx.beginPath(); ctx.arc(c.x, c.y, 9, 0, Math.PI*2); ctx.fill(); }
+  }
+  ctx.fillStyle = "#f43f5e"; ctx.beginPath(); ctx.arc(player.x+11, player.y+11, 11, 0, Math.PI*2); ctx.fill();
+  for (let t of trees) {
+    ctx.fillStyle = "#14532d"; ctx.beginPath(); ctx.arc(t.x, t.y, t.r, 0, Math.PI*2); ctx.fill();
+  }
+  ctx.restore();
+  let mmSize = 80, mmX = canvas.width - mmSize - 10, mmY = 10;
+    ctx.fillStyle = "rgba(15, 23, 42, 0.8)"; ctx.fillRect(mmX, mmY, mmSize, mmSize);
+  for (let c of coins) {
+    if (!c.taken) { ctx.fillStyle = "#facc15"; ctx.fillRect(mmX+(c.x/WORLD_SIZE)*mmSize, mmY+(c.y/WORLD_SIZE)*mmSize, 3, 3); }
+  }
+  ctx.fillStyle = "#f43f5e"; ctx.beginPath(); ctx.arc(mmX+(player.x/WORLD_SIZE)*mmSize, mmY+(player.y/WORLD_SIZE)*mmSize, 3, 0, Math.PI*2); ctx.fill();
+}
+
+function gameLoop() { update(); draw(); requestAnimationFrame(gameLoop); }
+initCityGame();
+gameLoop();
+</script>
+</body>
+</html>
+  
